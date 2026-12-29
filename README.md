@@ -1,6 +1,8 @@
 # 🥌 Curling Clash
 
-<!-- make.fun badge goes here once the public repository exists -->
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/znedgdoj63/makefun-curling-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/znedgdoj63/makefun-curling-game/reward.svg)
 
 A tiny, complete curling duel in a **single HTML file** — no build step, no
 assets, no dependencies, no network requests. Open `game/index.html` in any
